@@ -1,0 +1,3 @@
+in Day1 programs , learnt about let , var , const and how to syntax in Js .
+installed node js and learnt how to run programs using terminals using node
+practiced if , while , for , switch loops programs .
