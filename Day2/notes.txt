@@ -1,0 +1,41 @@
+In Day2 , dicussed about how to declare a function and invoke it .
+learnt normal function and arrow functions.
+
+normal function does not need to declare the return type .
+function functionname(){
+    function code goes here
+}
+
+Arrow function - 
+In javascript , js create a variable and stores a function in it , thats called arrow function.
+
+const funcname =() =>{
+    function code 
+}
+
+created a const variable named funcname and added the function into it .
+
+Arrays in javascript - 
+
+no need to delcare the data type of array and must use [] not {} as in java.
+
+let arrayname = []; //empty array
+let arrayanme = Array[6]; //declared array of size 6
+let arrayname = [10,2,3,4,5]; //array of elements .
+
+as in java arrays we use add and remove , in Javascript we use push() and pop() methods .
+
+most common used methods -
+
+push(element) - add to array
+pop(e) - remove from array
+length - length of array
+foreach - looping over array
+includes(e) - check if its present or not , and returns boolean
+indexOf(e) -  returns the index of element
+join() - combines array into string and returns that as new string.
+reverse() - reverse the array
+sort() - sort the array in asc
+forEach() - looping over 
+filter() - filters the array content based on the filter condition
+map() - transform the elements .
