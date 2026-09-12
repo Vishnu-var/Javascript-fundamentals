@@ -1,0 +1,65 @@
+ revising function declaration and problems on arrays.
+ = assignment
+ == comparision loose equality
+ === strict equality
+
+Function declaration.
+ function sum(){
+    ..........
+ }
+
+ sum;
+
+Arrow function expression
+ const sum = () => {
+    .........
+ }
+
+array defined with [........] and indexing with array[index]
+
+working on arrays with - 
+push() => push to end
+pop() => remove to end
+shift() => remove from begining 
+unshift() => add to begining
+includes() => contains or not
+indexOf() => find position
+
+methods that modify original array - push , pop , shift , unshift 
+-------------------------------
+
+forEach() => do something to every element
+map() => do something new with every element and transform into new array.
+ map() returns a new array everytime , while forEach does not.
+filter() => do something to elements which meet special condition. filtering the array not transforming , just check the element met condition or not and do accordingly.
+
+
+let bar = ar.map((num)=> num+5); //this way of writing is called short form of an arrow function with an implicit return.
+
+let sar = ar.map((num)=>{
+    return num*num;
+});  // full version.
+
+In an arrow function, if the body has a single expression, {} and return can be omitted because JavaScript automatically returns that expression’s result.
+
+find() => find works similar to filter it waits for the special condition to be met and acts on the first matching element. 
+
+find only give first matching element , where as filter give whatver matching elements in an array form.
+
+if nothing matches in the find it returns undefined.
+
+reduce() => is mainly used when you want to take an array and produce one final value.
+Syntax - 
+reduce((accumulator, currentElement) => {
+    // decide what the accumulator becomes
+}, initialValue); 
+
+syntax - arr.reduce((total, num) => total + num, 0); //sum of all elements ,
+
+ not only used for sum but for others also which have accumulator.
+
+numbers → sum
+numbers → maximum
+numbers → count
+objects → grouped object
+objects → total price
