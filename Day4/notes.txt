@@ -1,0 +1,185 @@
+* Concatenation & Interpolation 
+
+concatenation uses "...." to print any string and used to attach it other string.
+
+console.log("hi vishnu"+" vardhan");
+
+Interpolation : uses `The ${item} costs $${price}.` this way of writing . here $(variables )
+
+-------------------------------------------
+
+* Objects 
+
+Objects stores data in key value pairs.
+
+syntax to create object and have some data in it.
+
+let ObjectName = {
+    name : "vishnu",
+    age : 27,
+    Sex : 'M'
+}
+
+object will have separate properties in it.
+
+Objects can store multiple data types and and each keyname should have : and value should be added . each key-value pair separated with comma ,
+
+example : 
+
+let Class = {
+    name : "vishnu",
+    subject : "maths",
+    marks: 98
+}
+
+In above object we can access its properties by diff ways .
+
+ 1. dot notation.
+ 2. Bracket notation.
+ 
+ Dot notation : console.log(Class.name);
+ Bracket notation : console.log(Class["name"]);
+
+Bracket notation have advantage over dot notation - Use dot notation by default. Use bracket notation when the property is dynamic or the property name requires it.
+
+when the properties are dynamic or diff names tht js cannot indentify , property name is stored in variable [] use bracket notation . mostly used this .
+
+-----------
+
+Nested Objects
+
+having objects in other objects , this can be used in Test data and API responses often contain nested objects.
+
+let Class = {
+    name : "vishnu",
+    subject : "maths",
+    marks: 98,
+    address : {
+        phone : 89689,
+        street : "ajfhu",
+    }
+}
+
+console.log(Class.name); => gives the name from class object
+console.log(Class.address.phone); => gives the phone from address object inside of class object.
+
+-------------
+
+Arrays inside Objects and Objects inside Arrays
+
+when arrays are present inside of objects , they can be accessed using indexing. Automation test data frequently combines arrays and objects.
+
+let user = {
+    name: "Rahul",
+    skills: ["Java", "Selenium", "JavaScript"]
+};
+
+console.log(user.skills[1]); //prints selenium 1st index in skills of user cls.
+
+can use all the array methods in here as well.
+
+------------
+
+Iterating through the objects 
+
+As the objects stores the data in key value pairs , we can iterate over keys , values and pairs as well separately.
+
+diff approaches - 
+
+We’ll learn four approaches, one at a time.
+
+1. for...in
+2. Object.keys()
+3. Object.values()
+4. Object.entries()
+
+1. for.. in 
+
+let employee = {
+    name: "Rahul",
+    age: 28,
+    role: "QA Engineer",
+    experience: 4
+};
+
+for (let key in employee) { //JavaScript goes through the object’s enumerable property keys, one by one.
+    console.log(key); //prints the keys in objects - name , age , role , exper...
+    console.log(employee[key]); //if u want the value stored in the key - preferred because key is just a variable can change its content based on the contents of objects
+    console.log(key, ":", employee[key]); //to print both key values .
+}
+
+key gives the current property name 
+object[key] gives the current property value
+
+->Object.keys(objectname) gives the keys names in an array.
+
+-----------
+
+Object Destructing .
+
+Destructuring allows you to extract properties from an object and store their values in variables.
+
+example - 
+
+let employee = {
+    name: "Rahul",
+    age: 28,
+    role: "QA Engineer",
+    experience: 4
+};
+
+in above class if u want pull out the values and store it u would do it as below.
+
+let name = employee.name; 
+let age = employee.age;
+
+writing like above does the job and can be tiring if u have multiple values in objects.
+
+how to destructure this .
+
+let{name,age,role,experience} = employee ; 
+
+syntax => let{propertyname,propertyname} = objectname;
+
+now u can directly access property.
+
+U can also rename the variable and store the property value.
+
+let{name : employeename} = employee; //we renamed name as employee name here
+
+console.log(employeename); 
+
+Default values in destructing - if unknown property is called throws undefined error.
+
+example below - 
+
+let tester = {
+    name: "Vishnu",
+    framework: "Playwright"
+};
+
+let { name, experience } = tester; //experince is not defined.
+
+console.log(name);
+console.log(experience); //gives undefined as op.
+
+let { name, experience = 0 } = tester; //here experience default value is given as 0
+
+console.log(name);
+console.log(experience); //so here 0 will be returned not undefined.
+
+** The default is also used if the property exists but its value is undefined. It is not used when the value is null.
+
+-----------
+
+Spread Operator 
+
+Spread operator is used to spread the elements from one array into another.
+
+let ary1 = [1,2,3,4];
+
+let ary2 = [...ary1,5,6]; //these 3 dots are spread operator.
+
+console.log(ary1); //1,2,3,4
+console.log(ary2); //1,2,3,4,5,6
+

@@ -1,0 +1,23 @@
+Week 1
+✓ Variables - done 
+✓ Conditions - done 
+✓ Loops - done
+✓ Functions - done
+✓ Arrow Functions - done
+
+Week 2
+✓ Arrays - done
+✓ Objects - done 
+✓ JSON
+✓ Async/Await
+
+Week 3
+✓ Playwright Locators
+✓ Assertions
+✓ Fixtures
+✓ Page Object Model
+
+Week 4
+✓ API Testing in Playwright
+✓ Data Driven Testing
+✓ Framework Structure

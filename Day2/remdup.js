@@ -18,3 +18,4 @@ const remdup = (arr) => {
 }
 
 console.log(remdup(arr));
+
